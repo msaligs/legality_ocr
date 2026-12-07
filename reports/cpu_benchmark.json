@@ -1,0 +1,20 @@
+{
+  "artifacts": {
+    "detector_onnx": "models\\detector.onnx",
+    "recognizer_fp32": "models\\recognizer_fp32.onnx",
+    "recognizer_int8": "models\\recognizer_int8.onnx",
+    "vocab": "models\\vocab.txt"
+  },
+  "detector_onnx_size_mb": 15.33,
+  "detector_single_image_warmup_ms": 662.27,
+  "recognizer_benchmark": {
+    "batch_size": 16,
+    "pytorch_fp32_median_ms": 58.79,
+    "onnx_fp32_median_ms": 23.98,
+    "onnx_int8_median_ms": 25.52,
+    "speedup_onnx_fp32_vs_pytorch": 2.45,
+    "speedup_onnx_int8_vs_pytorch": 2.3,
+    "onnx_fp32_size_mb": 17.23,
+    "onnx_int8_size_mb": 12.84
+  }
+}

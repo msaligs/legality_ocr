@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocr-redactor"
+version = "1.0.0"
+description = "CPU-optimized OCR transcription and inpainting-based text redaction utility"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26.0",
+    "opencv-python>=4.9.0",
+    "onnxruntime>=1.18.0",
+    "pyclipper>=1.3.0",
+    "pillow>=10.0.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "python-multipart>=0.0.9",
+]
+
+[project.scripts]
+textrecognizer = "cli.main:main"
+
+[tool.setuptools.packages.find]
+include = ["ocr_engine*", "cli*", "api*"]

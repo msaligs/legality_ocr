@@ -1,0 +1,316 @@
+[
+  {
+    "epoch": 0,
+    "train_loss": null,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.84,
+      "char_precision": 0.9563,
+      "char_recall": 0.9857,
+      "char_f1": 0.9708,
+      "mean_edit_distance": 0.23,
+      "cer": 0.047,
+      "normalized_edit_similarity": 0.9602
+    }
+  },
+  {
+    "epoch": 1,
+    "train_loss": 0.4626,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.85,
+      "char_precision": 0.9622,
+      "char_recall": 0.9877,
+      "char_f1": 0.9748,
+      "mean_edit_distance": 0.21,
+      "cer": 0.0429,
+      "normalized_edit_similarity": 0.9604
+    },
+    "epoch_sec": 60.61
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.3344,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.85,
+      "char_precision": 0.9659,
+      "char_recall": 0.9857,
+      "char_f1": 0.9757,
+      "mean_edit_distance": 0.22,
+      "cer": 0.045,
+      "normalized_edit_similarity": 0.9583
+    },
+    "epoch_sec": 50.77
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.2811,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.87,
+      "char_precision": 0.9698,
+      "char_recall": 0.9836,
+      "char_f1": 0.9766,
+      "mean_edit_distance": 0.2,
+      "cer": 0.0409,
+      "normalized_edit_similarity": 0.9644
+    },
+    "epoch_sec": 47.86
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.245,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.89,
+      "char_precision": 0.9757,
+      "char_recall": 0.9836,
+      "char_f1": 0.9796,
+      "mean_edit_distance": 0.17,
+      "cer": 0.0348,
+      "normalized_edit_similarity": 0.9734
+    },
+    "epoch_sec": 40.81
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.2209,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.89,
+      "char_precision": 0.9737,
+      "char_recall": 0.9836,
+      "char_f1": 0.9786,
+      "mean_edit_distance": 0.16,
+      "cer": 0.0327,
+      "normalized_edit_similarity": 0.9735
+    },
+    "epoch_sec": 40.06
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.1998,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.9,
+      "char_precision": 0.9757,
+      "char_recall": 0.9857,
+      "char_f1": 0.9807,
+      "mean_edit_distance": 0.15,
+      "cer": 0.0307,
+      "normalized_edit_similarity": 0.9755
+    },
+    "epoch_sec": 44.77
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.1825,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.94,
+      "char_precision": 0.9837,
+      "char_recall": 0.9877,
+      "char_f1": 0.9857,
+      "mean_edit_distance": 0.11,
+      "cer": 0.0225,
+      "normalized_edit_similarity": 0.9831
+    },
+    "epoch_sec": 44.58
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.1795,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.93,
+      "char_precision": 0.9837,
+      "char_recall": 0.9857,
+      "char_f1": 0.9847,
+      "mean_edit_distance": 0.12,
+      "cer": 0.0245,
+      "normalized_edit_similarity": 0.982
+    },
+    "epoch_sec": 41.97
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.1632,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.93,
+      "char_precision": 0.9837,
+      "char_recall": 0.9857,
+      "char_f1": 0.9847,
+      "mean_edit_distance": 0.12,
+      "cer": 0.0245,
+      "normalized_edit_similarity": 0.982
+    },
+    "epoch_sec": 41.03
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.1612,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.93,
+      "char_precision": 0.9837,
+      "char_recall": 0.9857,
+      "char_f1": 0.9847,
+      "mean_edit_distance": 0.12,
+      "cer": 0.0245,
+      "normalized_edit_similarity": 0.982
+    },
+    "epoch_sec": 40.94
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.1516,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.94,
+      "char_precision": 0.9837,
+      "char_recall": 0.9877,
+      "char_f1": 0.9857,
+      "mean_edit_distance": 0.11,
+      "cer": 0.0225,
+      "normalized_edit_similarity": 0.9831
+    },
+    "epoch_sec": 42.42
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.1483,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.94,
+      "char_precision": 0.9837,
+      "char_recall": 0.9877,
+      "char_f1": 0.9857,
+      "mean_edit_distance": 0.11,
+      "cer": 0.0225,
+      "normalized_edit_similarity": 0.9831
+    },
+    "epoch_sec": 45.62
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.1477,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.95,
+      "char_precision": 0.9857,
+      "char_recall": 0.9877,
+      "char_f1": 0.9867,
+      "mean_edit_distance": 0.1,
+      "cer": 0.0204,
+      "normalized_edit_similarity": 0.9851
+    },
+    "epoch_sec": 44.26
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.141,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.94,
+      "char_precision": 0.9817,
+      "char_recall": 0.9857,
+      "char_f1": 0.9837,
+      "mean_edit_distance": 0.12,
+      "cer": 0.0245,
+      "normalized_edit_similarity": 0.9819
+    },
+    "epoch_sec": 40.48
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.1428,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.94,
+      "char_precision": 0.9817,
+      "char_recall": 0.9857,
+      "char_f1": 0.9837,
+      "mean_edit_distance": 0.12,
+      "cer": 0.0245,
+      "normalized_edit_similarity": 0.9819
+    },
+    "epoch_sec": 40.09
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.1314,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.94,
+      "char_precision": 0.9817,
+      "char_recall": 0.9857,
+      "char_f1": 0.9837,
+      "mean_edit_distance": 0.12,
+      "cer": 0.0245,
+      "normalized_edit_similarity": 0.9819
+    },
+    "epoch_sec": 40.5
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.1366,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.94,
+      "char_precision": 0.9817,
+      "char_recall": 0.9857,
+      "char_f1": 0.9837,
+      "mean_edit_distance": 0.12,
+      "cer": 0.0245,
+      "normalized_edit_similarity": 0.9819
+    },
+    "epoch_sec": 39.59
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.1319,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.94,
+      "char_precision": 0.9817,
+      "char_recall": 0.9857,
+      "char_f1": 0.9837,
+      "mean_edit_distance": 0.12,
+      "cer": 0.0245,
+      "normalized_edit_similarity": 0.9819
+    },
+    "epoch_sec": 40.43
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.1307,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.94,
+      "char_precision": 0.9817,
+      "char_recall": 0.9857,
+      "char_f1": 0.9837,
+      "mean_edit_distance": 0.12,
+      "cer": 0.0245,
+      "normalized_edit_similarity": 0.9819
+    },
+    "epoch_sec": 40.38
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.1307,
+    "val_metrics": {
+      "num_samples": 100,
+      "word_accuracy": 0.94,
+      "char_precision": 0.9817,
+      "char_recall": 0.9857,
+      "char_f1": 0.9837,
+      "mean_edit_distance": 0.12,
+      "cer": 0.0245,
+      "normalized_edit_similarity": 0.9819
+    },
+    "epoch_sec": 39.68
+  }
+]

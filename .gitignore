@@ -1,0 +1,41 @@
+# Python & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Testing & caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Dataset (IIIT5K archive)
+archive/
+
+# Trained checkpoints & exported ONNX binaries
+models/*.pt
+models/*.onnx
+
+# Generated CLI outputs & sample redacted previews
+outputs/
+reports/samples/
+*_text.json
+*_redacted.png
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,54 @@
+{
+  "iiit5k_test_recognition": {
+    "pretrained_baseline_pytorch": {
+      "num_samples": 3000,
+      "word_accuracy": 0.7373,
+      "char_precision": 0.9167,
+      "char_recall": 0.9243,
+      "char_f1": 0.9205,
+      "mean_edit_distance": 0.5283,
+      "cer": 0.1038,
+      "normalized_edit_similarity": 0.9113
+    },
+    "finetuned_pytorch_fp32": {
+      "num_samples": 3000,
+      "word_accuracy": 0.739,
+      "char_precision": 0.9392,
+      "char_recall": 0.9039,
+      "char_f1": 0.9212,
+      "mean_edit_distance": 0.581,
+      "cer": 0.1142,
+      "normalized_edit_similarity": 0.8981
+    },
+    "finetuned_onnx_fp32": {
+      "num_samples": 3000,
+      "word_accuracy": 0.739,
+      "char_precision": 0.9392,
+      "char_recall": 0.9039,
+      "char_f1": 0.9212,
+      "mean_edit_distance": 0.581,
+      "cer": 0.1142,
+      "normalized_edit_similarity": 0.8981
+    },
+    "finetuned_onnx_int8": {
+      "num_samples": 3000,
+      "word_accuracy": 0.7367,
+      "char_precision": 0.937,
+      "char_recall": 0.9043,
+      "char_f1": 0.9203,
+      "mean_edit_distance": 0.58,
+      "cer": 0.114,
+      "normalized_edit_similarity": 0.8989
+    }
+  },
+  "synthetic_multiword_e2e_and_redaction": {
+    "num_synthetic_pages": 25,
+    "det_precision": 0.8185,
+    "det_recall": 0.884,
+    "det_f1": 0.85,
+    "e2e_word_accuracy_on_matched": 0.7225,
+    "e2e_word_accuracy_overall": 0.64,
+    "e2e_mean_edit_distance_on_matched": 0.5528,
+    "redacted_residual_words_total": 16
+  }
+}
